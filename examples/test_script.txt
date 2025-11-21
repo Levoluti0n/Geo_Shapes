@@ -1,0 +1,4 @@
+create_rectangle -name Rect1 -coord_1 {5,5} -coord_2 {13,7.5}
+create_triangle -name Triangle_1 -coord_1 {12,25} -coord_2 {25,25} -coord_3 {18.5,16}
+connect -object_name_1 Rect1 -object_name_2 Triangle_1
+
